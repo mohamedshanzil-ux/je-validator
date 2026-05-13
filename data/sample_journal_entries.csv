@@ -1,0 +1,43 @@
+entry_id,line_no,date,account_code,account_name,description,debit,credit,posted_by
+JE-001,1,2026-04-01,1100,Bank,Receipt from customer Hassan Trading,50000.00,0.00,JDoe
+JE-001,2,2026-04-01,1200,Accounts Receivable,Receipt from customer Hassan Trading,0.00,50000.00,JDoe
+JE-002,1,2026-04-02,5300,Office Supplies,Stationery purchase - Al-Karam,1250.00,0.00,MAli
+JE-002,2,2026-04-02,2100,Accounts Payable,Stationery purchase - Al-Karam,0.00,1250.00,MAli
+JE-003,1,2026-04-03,5100,Salary Expense,Salary accrual April 2026,250000.00,0.00,SKhan
+JE-003,2,2026-04-03,2200,Salaries Payable,Salary accrual April 2026,0.00,250000.00,SKhan
+JE-004,1,2026-04-05,5400,Rent Expense,Office rent April,75000.00,0.00,JDoe
+JE-004,2,2026-04-05,1100,Bank,Office rent April,0.00,75000.00,JDoe
+JE-005,1,2026-04-06,5500,Depreciation Expense,Monthly depreciation - Vehicles,12000.00,0.00,SKhan
+JE-005,2,2026-04-06,1810,Accumulated Depreciation - Vehicles,Monthly depreciation - Vehicles,0.00,12000.00,SKhan
+JE-006,1,2026-04-07,1200,Accounts Receivable,Sales invoice INV-3421,113000.00,0.00,MAli
+JE-006,2,2026-04-07,4100,Sales Revenue,Sales invoice INV-3421,0.00,100000.00,MAli
+JE-006,3,2026-04-07,2400,Sales Tax Payable,Sales invoice INV-3421,0.00,13000.00,MAli
+JE-007,1,2026-04-08,1700,Office Equipment,Laptop purchase - Dell,45000.00,0.00,JDoe
+JE-007,2,2026-04-08,1100,Bank,Laptop purchase - Dell,0.00,50000.00,JDoe
+JE-008,1,2026-04-11,1110,Petty Cash,Petty cash replenishment,5000.00,0.00,MAli
+JE-008,2,2026-04-11,1100,Bank,Petty cash replenishment,0.00,5000.00,MAli
+JE-009,1,2026-04-13,5700,Marketing Expense,Q2 campaign - JWT,500000.00,0.00,SKhan
+JE-009,2,2026-04-13,1100,Bank,Q2 campaign - JWT,0.00,500000.00,SKhan
+JE-010,1,2026-04-14,,Unknown,Adjustment entry,10000.00,0.00,JDoe
+JE-010,2,2026-04-14,1100,Bank,Adjustment entry,0.00,10000.00,JDoe
+JE-011,1,2026-04-15,2100,Accounts Payable,Vendor payment - PTCL,35000.00,0.00,JDoe
+JE-011,2,2026-04-15,1100,Bank,Vendor payment - PTCL,0.00,35000.00,JDoe
+JE-012,1,2026-04-16,1300,Inventory,Goods received - Suppliers Co,80000.00,0.00,MAli
+JE-012,2,2026-04-16,2100,Accounts Payable,Goods received - Suppliers Co,0.00,80000.00,MAli
+JE-013,1,2026-04-17,5200,Utilities Expense,K-Electric April bill,28500.00,0.00,SKhan
+JE-013,2,2026-04-17,1100,Bank,K-Electric April bill,0.00,28500.00,SKhan
+JE-014,1,2026-04-20,5300,Office Supplies,Stationery - Al-Karam,1250.00,0.00,MAli
+JE-014,2,2026-04-20,2100,Accounts Payable,Stationery - Al-Karam,0.00,1250.00,MAli
+JE-015,1,2026-04-21,1200,Accounts Receivable,Sales invoice INV-3422,67800.00,0.00,MAli
+JE-015,2,2026-04-21,4100,Sales Revenue,Sales invoice INV-3422,0.00,60000.00,MAli
+JE-015,3,2026-04-21,2400,Sales Tax Payable,Sales invoice INV-3422,0.00,7800.00,MAli
+JE-016,1,2026-04-22,5600,Insurance Expense,Vehicle insurance,18750.00,0.00,JDoe
+JE-016,2,2026-04-22,1100,Bank,Vehicle insurance,0.00,18750.00,JDoe
+JE-017,1,2026-04-23,5800,Travel Expense,Karachi-Lahore trip,32400.00,0.00,SKhan
+JE-017,2,2026-04-23,1100,Bank,Karachi-Lahore trip,0.00,32400.00,SKhan
+JE-018,1,2026-04-27,5300,Office Supplies,Printer cartridges,8900.00,0.00,MAli
+JE-018,2,2026-04-27,1100,Bank,Printer cartridges,0.00,8900.00,MAli
+JE-019,1,2026-04-28,1100,Bank,Customer receipt - Karachi Mills,125000.00,0.00,JDoe
+JE-019,2,2026-04-28,1200,Accounts Receivable,Customer receipt - Karachi Mills,0.00,125000.00,JDoe
+JE-020,1,2026-04-30,5500,Depreciation Expense,Monthly depreciation - Equipment,8500.00,0.00,SKhan
+JE-020,2,2026-04-30,1820,Accumulated Depreciation - Equipment,Monthly depreciation - Equipment,0.00,8500.00,SKhan
